@@ -67,7 +67,9 @@ def cargar_texto(ruta: Path) -> str:
 def quitar_encabezado_y_capitulos(texto: str) -> str:
     """Quita la línea de título entre corchetes y los encabezados 'CHAPTER ...'."""
     texto = re.sub(r"^\[.*?\]\s*", "", texto)                      # [Alice's Adventures ...]
-    texto = re.sub(r"^CHAPTER [IVXLC]+\..*$", "", texto, flags=re.MULTILINE)
+    texto = re.sub(r"^\s*CHAPTER [IVXLC]+\.?.*$", "", texto, flags=re.MULTILINE)
+    # El capítulo XII tiene su título en una línea aparte y con sangría
+    texto = re.sub(r"^\s{4,}Alice's Evidence\s*$", "", texto, flags=re.MULTILINE)
     return texto
 
 
