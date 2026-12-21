@@ -4,6 +4,7 @@ contourpy==1.4.0
 cycler==0.12.1
 defusedxml==0.7.1
 fonttools==4.69.1
+gensim==4.4.0
 joblib==1.6.0
 kiwisolver==1.5.1
 matplotlib==3.11.2
@@ -19,6 +20,8 @@ python-dateutil==4.0.0
 regex==2026.12.19
 scikit-learn==1.10.0
 scipy==1.18.1
+smart_open==10.0.5
 threadpoolctl==3.8.0
 tqdm==4.70.2
 tzdata==2026.6
+wrapt==2.5.2
